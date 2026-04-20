@@ -1,18 +1,13 @@
 # Node
 node_modules/
 .next/
-out/
 
-# Java
+# Backend
 target/
-*.jar
-
-# Logs
-*.log
-
-# OS
-.DS_Store
-Thumbs.db
 
 # Env
 .env
+.env.local
+
+# Logs
+*.log
