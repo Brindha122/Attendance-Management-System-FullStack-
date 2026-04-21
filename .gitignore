@@ -1,0 +1,13 @@
+# Node
+node_modules/
+.next/
+
+# Backend
+target/
+
+# Env
+.env
+.env.local
+
+# Logs
+*.log
